@@ -1,0 +1,20 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: "1.22"
+      - name: Testes, demo e gráfico
+        run: |
+          chmod +x bin/ara509
+          go vet ./...
+          go test ./... -count=1
+          ./bin/ara509 demo
+          ./bin/ara509 grafico /tmp/ara509-grafico.svg
+          diff assets/grafico.svg /tmp/ara509-grafico.svg
+          ./bin/ara509 organizar exemplo/maternidade.json > /dev/null
+          ./bin/ara509 gestacao 2026-07-07 2026-12-15
