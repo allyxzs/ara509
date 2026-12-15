@@ -1,0 +1,133 @@
+{
+  "familia": "Família de exemplo",
+  "dum": "2026-07-07",
+  "enxoval": [
+    {
+      "item": "Bodies RN (6)",
+      "categoria": "roupinhas",
+      "pronto": true
+    },
+    {
+      "item": "Macacões P (4)",
+      "categoria": "roupinhas",
+      "pronto": true
+    },
+    {
+      "item": "Meinhas e luvinhas",
+      "categoria": "roupinhas",
+      "pronto": true
+    },
+    {
+      "item": "Manta de algodão",
+      "categoria": "roupinhas",
+      "pronto": false
+    },
+    {
+      "item": "Fraldas RN (pacote)",
+      "categoria": "higiene",
+      "pronto": true
+    },
+    {
+      "item": "Lenços umedecidos",
+      "categoria": "higiene",
+      "pronto": true
+    },
+    {
+      "item": "Pomada para assadura",
+      "categoria": "higiene",
+      "pronto": false
+    },
+    {
+      "item": "Banheira",
+      "categoria": "higiene",
+      "pronto": true
+    },
+    {
+      "item": "Berço montado",
+      "categoria": "quarto",
+      "pronto": true
+    },
+    {
+      "item": "Colchão do berço",
+      "categoria": "quarto",
+      "pronto": true
+    },
+    {
+      "item": "Carrinho",
+      "categoria": "passeio",
+      "pronto": false
+    },
+    {
+      "item": "Bebê-conforto",
+      "categoria": "passeio",
+      "pronto": false
+    }
+  ],
+  "mamadas": [
+    {
+      "inicio": "06:10",
+      "duracaoMin": 18,
+      "lado": "esquerdo"
+    },
+    {
+      "inicio": "09:05",
+      "duracaoMin": 15,
+      "lado": "direito"
+    },
+    {
+      "inicio": "12:20",
+      "duracaoMin": 20,
+      "lado": "esquerdo"
+    },
+    {
+      "inicio": "15:10",
+      "duracaoMin": 14,
+      "lado": "direito"
+    },
+    {
+      "inicio": "18:30",
+      "duracaoMin": 22,
+      "lado": "esquerdo"
+    },
+    {
+      "inicio": "21:15",
+      "duracaoMin": 17,
+      "lado": "direito"
+    }
+  ],
+  "sonos": [
+    {
+      "inicio": "00:40",
+      "fim": "03:10"
+    },
+    {
+      "inicio": "04:00",
+      "fim": "06:00"
+    },
+    {
+      "inicio": "13:00",
+      "fim": "14:30"
+    },
+    {
+      "inicio": "19:40",
+      "fim": "21:00"
+    }
+  ],
+  "consultas": [
+    {
+      "tipo": "Pré-natal",
+      "data": "2026-11-18",
+      "local": "UBS do bairro"
+    },
+    {
+      "tipo": "Pré-natal",
+      "data": "2026-12-22",
+      "local": "UBS do bairro"
+    },
+    {
+      "tipo": "Conhecer a pediatra",
+      "data": "2027-01-20",
+      "local": "Clínica Girassol"
+    }
+  ]
+}
